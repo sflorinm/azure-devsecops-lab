@@ -1,4 +1,5 @@
 # Azure DevSecOps Lab (Terraform)
+![Terraform CI](https://github.com/sflorinm/azure-devsecops-lab/actions/workflows/terraform.yml/badge.svg)
 
 Infrastructură de rețea în Azure creată ca cod (IaC) folosind Terraform.
 
