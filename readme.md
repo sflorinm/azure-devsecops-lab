@@ -3,7 +3,7 @@
 
 Infrastructură de rețea în Azure creată ca cod (IaC) folosind Terraform.
 
-## Resurse deployate
+## Resurse
 - **Resource Group**: `rg-devops-lab-dev` (`germanywestcentral`)
 - **Virtual Network**: `vnet-devops-lab` (`10.0.0.0/16`)
   - `snet-public` (`10.0.1.0/24`)
